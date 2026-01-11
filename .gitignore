@@ -1,0 +1,20 @@
+# Binaries
+/bin/
+raft-toy
+raft-viz
+
+# Test/runtime data
+node*/
+*.jsonl
+
+# Go
+*.exe
+*.test
+*.out
+go.work
+go.work.sum
+
+# IDE
+.idea/
+.vscode/
+*.swp
